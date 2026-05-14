@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Arfa Next Boilerplate
 
-## Getting Started
+A production-ready Next.js boilerplate focused on scalability, maintainability, and developer experience. Built with the latest features of Next.js 16 and a modern feature-based architecture.
 
-First, run the development server:
+## 🚀 Tech Stack
+
+- **Framework:** [Next.js 16 (App Router)](https://nextjs.org/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS 4](https://tailwindcss.com/) + [Shadcn UI](https://ui.shadcn.com/)
+- **State Management:** [TanStack Query (React Query) v5](https://tanstack.com/query/latest)
+- **Forms:** [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
+- **Data Tables:** [TanStack Table v8](https://tanstack.com/table/latest)
+- **Authentication:** [NextAuth.js v5 (Beta)](https://authjs.dev/)
+- **Environment Variables:** [@t3-oss/env-nextjs](https://env.t3.gg/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+
+## 🏗️ Architecture
+
+This project follows a **feature-based architecture** located in `src/features`. Each feature folder is self-contained:
+
+- `api/`: React Query hooks for data fetching.
+- `components/`: Feature-specific UI components.
+- `services/`: Business logic and API calls.
+- `schemas/`: Zod validation schemas.
+- `types/`: TypeScript definitions.
+
+## 🛠️ Getting Started
+
+### 1. Clone the repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/fandiarfa26/arfa-next.git
+cd arfa-next
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Setup environment variables
 
-## Learn More
+Copy `.env.example` to `.env.local` and fill in the values:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+cp .env.example .env.local
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Required variables:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `DATABASE_URL`: Your database connection string.
+- `AUTH_SECRET`: A secret string for NextAuth.
+- `NEXT_PUBLIC_API_URL`: The base URL for your API.
 
-## Deploy on Vercel
+### 4. Run the development server
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+pnpm dev
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📜 Scripts
+
+- `pnpm dev`: Start development server.
+- `pnpm build`: Build the production application.
+- `pnpm start`: Start production server.
+- `pnpm lint`: Run ESLint check.
+- `pnpm format`: Format code with Prettier.
