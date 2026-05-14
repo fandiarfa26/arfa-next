@@ -1,0 +1,32 @@
+# Arfa-Next Boilerplate Roadmap
+
+## [x] Phase 1: Authentication & Security
+- [x] Integrate Auth.js (NextAuth) or Clerk
+- [x] Set up middleware for protected/public routes
+- [x] Create basic Auth UI (Login/Register/Profile)
+
+## [ ] Phase 2: Theme & Global UI
+- [ ] Integrate `next-themes` for Dark/Light mode
+- [ ] Build a Theme Switcher component
+- [ ] Create Global Layout components (Navbar, Footer, MainShell) in `src/components/shared`
+- [ ] Add common UI feedback components (Toast notifications, Loading Skeletons)
+
+## [ ] Phase 3: Testing & Quality Assurance
+- [ ] Set up Vitest + React Testing Library for unit tests
+- [ ] Set up Playwright for E2E testing
+- [ ] Configure GitHub Actions for CI (lint, test, build)
+
+## [ ] Phase 4: API & Error Handling Refinement
+- [ ] Enhance `apiFetch` with automatic token handling
+- [ ] Implement global error mapping (API -> Zod -> UI)
+- [ ] Add request caching/deduplication strategies where applicable
+
+## [ ] Phase 5: SEO & Internationalization
+- [ ] Implement `next-intl` for i18n support
+- [ ] Add `sitemap.ts` and `robots.txt` generators
+- [ ] Create an SEO utility for dynamic OG images and metadata
+
+## [ ] Phase 6: Documentation
+- [ ] Replace default README.md with project-specific documentation
+- [ ] Document Feature-based architecture and folder structure
+- [ ] Add a "Getting Started" guide for new features
