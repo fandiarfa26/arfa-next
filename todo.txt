@@ -5,11 +5,11 @@
 - [x] Set up middleware for protected/public routes
 - [x] Create basic Auth UI (Login/Register/Profile)
 
-## [ ] Phase 2: Theme & Global UI
-- [ ] Integrate `next-themes` for Dark/Light mode
-- [ ] Build a Theme Switcher component
-- [ ] Create Global Layout components (Navbar, Footer, MainShell) in `src/components/shared`
-- [ ] Add common UI feedback components (Toast notifications, Loading Skeletons)
+## [x] Phase 2: Theme & Global UI
+- [x] Integrate `next-themes` for Dark/Light mode
+- [x] Build a Theme Switcher component
+- [x] Create Global Layout components (Navbar, Footer, MainShell) in `src/components/shared`
+- [x] Add common UI feedback components (Toast notifications, Loading Skeletons)
 
 ## [ ] Phase 3: Testing & Quality Assurance
 - [ ] Set up Vitest + React Testing Library for unit tests
