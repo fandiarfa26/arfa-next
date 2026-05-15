@@ -14,7 +14,7 @@ export function LoadingState({ text, className }: LoadingStateProps) {
         className,
       )}
     >
-      <Spinner size={32} />
+      <Spinner className="size-8" />
       <p className="text-sm font-medium">{text ?? 'Loading...'}</p>
     </div>
   )
