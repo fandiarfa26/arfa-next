@@ -16,10 +16,10 @@
 - [x] Set up Playwright for E2E testing
 - [x] Configure GitHub Actions for CI (lint, test, build)
 
-## [ ] Phase 4: API & Error Handling Refinement
-- [ ] Enhance `apiFetch` with automatic token handling
-- [ ] Implement global error mapping (API -> Zod -> UI)
-- [ ] Add request caching/deduplication strategies where applicable
+## [x] Phase 4: API & Error Handling Refinement
+- [x] Enhance `apiFetch` with automatic token handling
+- [x] Implement global error mapping (API -> Zod -> UI)
+- [x] Add request caching/deduplication strategies where applicable
 
 ## [ ] Phase 5: SEO & Internationalization
 - [ ] Implement `next-intl` for i18n support
