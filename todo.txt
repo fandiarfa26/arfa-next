@@ -11,10 +11,10 @@
 - [x] Create Global Layout components (Navbar, Footer, MainShell) in `src/components/shared`
 - [x] Add common UI feedback components (Toast notifications, Loading Skeletons)
 
-## [ ] Phase 3: Testing & Quality Assurance
-- [ ] Set up Vitest + React Testing Library for unit tests
-- [ ] Set up Playwright for E2E testing
-- [ ] Configure GitHub Actions for CI (lint, test, build)
+## [x] Phase 3: Testing & Quality Assurance
+- [x] Set up Vitest + React Testing Library for unit tests
+- [x] Set up Playwright for E2E testing
+- [x] Configure GitHub Actions for CI (lint, test, build)
 
 ## [ ] Phase 4: API & Error Handling Refinement
 - [ ] Enhance `apiFetch` with automatic token handling
